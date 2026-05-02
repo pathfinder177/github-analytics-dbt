@@ -9,6 +9,10 @@ models:
         tests:
           - unique
           - not_null
+      - name: repository_name
+        tests:
+          - unique
+          - not_null
 
   - name: dim_users
     description: "Dimension table for users"
@@ -18,11 +22,15 @@ models:
         tests:
           - unique
           - not_null
+      - name: username
+        tests:
+          - unique
+          - not_null
 
   - name: fct_daily_stats
     description: "Daily statistics by language"
     columns:
-      - name: language
-        description: "Date of the statistics"
+      - name: repo_count
+        description: "Repo count"
         tests:
           - not_null
