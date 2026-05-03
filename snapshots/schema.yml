@@ -1,0 +1,9 @@
+snapshots:
+  - name: repositories_snapshot
+    relation: ref('dim_repositories')
+    config:
+      database: GITHUB_ANALYTICS
+      schema: snapshots
+      unique_key: repository_id
+      strategy: timestamp
+      updated_at: repo_created_at

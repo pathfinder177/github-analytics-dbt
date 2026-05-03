@@ -4,6 +4,7 @@ version: '1.0.0'
 profile: 'default'
 
 model-paths: ["models"]
+snapshot-paths: ["snapshots"]
 test-paths: ["tests"]
 
 target-path: "target"
